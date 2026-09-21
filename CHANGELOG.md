@@ -2,6 +2,30 @@
 
   All notable changes to App Cleaner & Uninstaller will be documented in this file.
 
+## [10.0] – September 2026
+
+- Added the Network Access tab to see how much internet traffic each app uses and block the apps you don’t want online.
+- Added the Incompatible Applications filter to spot apps that won’t run on your version of macOS.
+- Redesigned the menu bar app and added network traffic control to it.
+- Expanded the Updates database by over 1,200 apps, now covering Safari extensions and Homebrew command-line tools.
+- Improved the app update mechanism.
+- Improved localization for a clearer experience in your language.
+- Improved overall app stability and reliability.
+
+## [9.4] – August 2026
+
+- Improved the app update mechanism.
+- Improved localization for a clearer experience in your language.
+- Improved overall app stability and reliability.
+
+## [9.3] – July 2026
+
+- Improved the engine for finding app support files and identifying which apps they belong to.
+- Expanded update detection and installation to support a wider range of apps.
+- Improved the removal of system extensions associated with uninstalled apps.
+- Added support for the tinted app icon style on macOS.
+- Improved overall app stability.
+
 ## [9.2.1] - May 2026
 
 ### Improved
