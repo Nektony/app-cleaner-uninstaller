@@ -2,6 +2,14 @@
 
   All notable changes to App Cleaner & Uninstaller will be documented in this file.
 
+## [10.0.2]
+
+- The Updates tab now recognizes more apps, detects new versions more accurately, and lets you show or hide Homebrew CLI updates.
+- App Summary now works better in every language the app supports.
+- On macOS 27, Security Insights displays app permissions correctly.
+- Leftover files are found more precisely for a more thorough cleanup.
+- Refined translations throughout the interface.
+
 ## [10.0] – September 2026
 
 - Added the Network Access tab to see how much internet traffic each app uses and block the apps you don’t want online.
