@@ -2,6 +2,17 @@
 
   All notable changes to App Cleaner & Uninstaller will be documented in this file.
 
+## [10.0.4]
+
+- Finding available updates got better for apps installed from the App Store, Homebrew, and other sources.
+- Fixed an issue with removing system apps on macOS 27.
+- Fixed several minor bugs.
+
+## [10.0.3]
+
+- App Cleaner & Uninstaller now checks app permissions with a simpler approach, so scanning runs without extra system prompts.
+- For several more apps, the Updates tab now lists exactly the new versions that are available, with nothing missed and nothing extra.
+
 ## [10.0.2]
 
 - The Updates tab now recognizes more apps, detects new versions more accurately, and lets you show or hide Homebrew CLI updates.
